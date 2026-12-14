@@ -1,10 +1,9 @@
-# tigr-humanize / humanize.tg
+# tigr-humanize / humanize/__init__.tg
 #
 # Pure-Tigr human-readable byte sizes and compact durations. The exposed
-# formatting conventions are documented in README.md.
+# formatting conventions are documented in humanize/docs/.
 #
-# CONVENTIONS CHOSEN (documented here per the task brief; see README.md for
-# the worked table this was hand-checked against):
+# CONVENTIONS CHOSEN (documented here per the task brief):
 #
 # 1. Byte sizes: BOTH binary (1024-based, IEC: KiB/MiB/GiB/TiB/PiB) and
 #    decimal (1000-based, SI: KB/MB/GB/TB/PB) are provided as two separate

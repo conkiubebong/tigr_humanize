@@ -1,10 +1,9 @@
-# Smoke test for humanize.tg - run with `tigr run smoke_test.tg` from this
-# directory before any consumer wires this in, and again after any edit to
-# humanize.tg.
+# Smoke test for the `humanize` import. Run from the repository root with
+# `daomai run --path . tests/smoke_test.tg` before any consumer wires this in,
+# and again after any edit to humanize/__init__.tg.
 #
 # Expected outputs were hand-computed independently (PowerShell, not this
-# module's own first-draft output) before being written here - see
-# README.md for the worked table.
+# module's own first-draft output) before being written here.
 
 from humanize import humanize_bytes_binary, humanize_bytes_decimal, humanize_duration
 
