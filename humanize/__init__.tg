@@ -1,4 +1,4 @@
-# tigr-humanize / humanize/__init__.tg
+# tigr_humanize / humanize/__init__.tg
 #
 # Pure-Tigr human-readable byte sizes and compact durations. The exposed
 # formatting conventions are documented in humanize/docs/.

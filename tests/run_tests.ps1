@@ -3,7 +3,7 @@
 param([string]$Daomai = "daomai")
 $here = Split-Path -Parent $MyInvocation.MyCommand.Path
 $root = Split-Path -Parent $here
-$out = Join-Path ([IO.Path]::GetTempPath()) "tigr-humanize-tests"
+$out = Join-Path ([IO.Path]::GetTempPath()) "tigr_humanize-tests"
 New-Item -ItemType Directory -Force $out | Out-Null
 # format_edges.tg is not run: it needs the reference table made by reference_sizes.py.
 $failed = $false

@@ -1,4 +1,4 @@
-# tigr-humanize / floatfmt.tg
+# tigr_humanize / floatfmt.tg
 #
 # Exact number text like the Rust standard library prints it, for programs that must match the
 # output of a Rust original byte for byte:

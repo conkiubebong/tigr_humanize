@@ -1,6 +1,10 @@
 {
   "name": "tigr_humanize",
   "description": "Format byte counts and durations for display.",
+  "summary": "Formats byte sizes (IEC and SI), compact durations, one-decimal floats and Rust-style float text for display.",
+  "domain": "text",
+  "use_when": "Show sizes like 1.0 GiB or durations like 1d1h1m1s to users; not for parsing or date formatting.",
+  "keywords": ["humanize", "format bytes", "filesize", "duration", "gib", "mb", "pretty print"],
   "latest": "v0.3.0",
   "versions": {
     "v0.1.4": {
