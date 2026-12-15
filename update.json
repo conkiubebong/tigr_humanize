@@ -4,8 +4,16 @@
   "summary": "Formats byte sizes (IEC and SI), compact durations, one-decimal floats and Rust-style float text for display.",
   "domain": "text",
   "use_when": "Show sizes like 1.0 GiB or durations like 1d1h1m1s to users; not for parsing or date formatting.",
-  "keywords": ["humanize", "format bytes", "filesize", "duration", "gib", "mb", "pretty print"],
-  "latest": "v0.3.0",
+  "keywords": [
+    "humanize",
+    "format bytes",
+    "filesize",
+    "duration",
+    "gib",
+    "mb",
+    "pretty print"
+  ],
+  "latest": "v0.3.1",
   "versions": {
     "v0.1.4": {
       "url": "https://github.com/conkiubebong/tigr-humanize/releases/download/v0.1.4/tigr-humanize-v0.1.4.zip",
@@ -28,6 +36,12 @@
     "v0.3.0": {
       "url": "https://github.com/conkiubebong/tigr_humanize/releases/download/v0.3.0/tigr_humanize-v0.3.0.zip",
       "sha256": "e84c390269bd5dc31362848de2c4b6314f9e5496c8c03cd51baa18df8c40f1c2",
+      "date": "2026-12-15",
+      "dependencies": {}
+    },
+    "v0.3.1": {
+      "url": "https://github.com/conkiubebong/tigr_humanize/releases/download/v0.3.1/tigr_humanize-v0.3.1.zip",
+      "sha256": "994e2d659d5931d2cc7f1a6b620f6bd6dc5f95d8e2d41fc8052b3535030ef967",
       "date": "2026-12-15",
       "dependencies": {}
     }
