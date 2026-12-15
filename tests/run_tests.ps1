@@ -1,4 +1,4 @@
-# tigr-humanize tests.
+# tigr_humanize tests.
 #   powershell -ExecutionPolicy Bypass -File tests\run_tests.ps1 [-Daomai PATH]
 param([string]$Daomai = "daomai")
 $here = Split-Path -Parent $MyInvocation.MyCommand.Path

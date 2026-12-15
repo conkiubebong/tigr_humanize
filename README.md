@@ -1,11 +1,11 @@
-# tigr-humanize
+# tigr_humanize
 
 Format numbers in pure Tigr: byte sizes (IEC and SI), compact durations, one-decimal floats, and float text that matches what Rust prints. No module dependencies. Tested on Windows x64 and Linux x64.
 
 ## Install
 
 ```
-daomai install tigr-humanize
+daomai install tigr_humanize
 ```
 
 ## Quick start

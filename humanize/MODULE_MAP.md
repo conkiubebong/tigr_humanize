@@ -2,7 +2,7 @@
 
 ## Capabilities
 
-Install `tigr-humanize` with `daomai install tigr-humanize` and import `humanize` or `floatfmt`. There are no external module dependencies. The release declares Windows x64. The current source also passes its tests on Linux x64.
+Install `tigr_humanize` with `daomai install tigr_humanize` and import `humanize` or `floatfmt`. There are no external module dependencies. The release declares Windows x64. The current source also passes its tests on Linux x64.
 
 | Task | Public API | Source |
 | --- | --- | --- |
@@ -17,7 +17,7 @@ Byte-size functions use exact integer rounding. The float helpers require a back
 
 See the [documentation](docs/README.md).
 
-- Distribution: `tigr-humanize`
+- Distribution: `tigr_humanize`
 - Import identifiers: `humanize`, `floatfmt`
 
 ## Source ownership

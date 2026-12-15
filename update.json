@@ -1,5 +1,5 @@
 {
-  "name": "tigr-humanize",
+  "name": "tigr_humanize",
   "description": "Format byte counts and durations for display.",
   "latest": "v0.2.1",
   "versions": {

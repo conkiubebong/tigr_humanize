@@ -1,6 +1,6 @@
-# tigr-humanize documentation
+# tigr_humanize documentation
 
-Install with `daomai install tigr-humanize`. The module has no dependencies.
+Install with `daomai install tigr_humanize`. The module has no dependencies.
 
 | Page | Contents |
 |---|---|
